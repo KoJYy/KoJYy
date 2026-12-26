@@ -14,7 +14,7 @@ Website & lab pribadi: [kojlab.me](https://kojlab.me)
 - **PingPong** — sistem kendali tangki air di ESP32 (ESP-IDF, C): sensor ultrasonik HC-SR04 dengan filter median, histeresis pompa, OLED SSD1306, LED PWM, dan dashboard web/JSON. Proyek pribadi, 2026.
   [github.com/KoJYy/PingPong](https://github.com/KoJYy/PingPong)
 - **ESP8266 Remote Laptop Controller** — kontrol shutdown/restart/sleep/lock dan status laptop dari HP lewat web server ESP8266 + daemon Python serial; ada varian gateway ESP-NOW dua modul. Proyek pribadi, 2026.
-  [github.com/KoJYy/esp-usb-dongle](https://github.com/KoJYy/esp-usb-dongle)
+  [github.com/KoJYy/esp8266-remote-laptop](https://github.com/KoJYy/esp8266-remote-laptop)
 - **MT7902 Linux Wi-Fi Driver** — port driver out-of-tree untuk MediaTek MT7902 (Filogic 310) dengan perbaikan runtime PCI PM. C/Linux kernel, 2026.
   [github.com/KoJYy/mt7902-linux-wifi-driver](https://github.com/KoJYy/mt7902-linux-wifi-driver)
 
